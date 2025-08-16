@@ -1,0 +1,11 @@
+﻿global using Carter;
+global using Mapster;
+global using MediatR;
+global using Ordering.Application.DTOs;
+global using Ordering.Application.Orders.Commands.CreateOrderCommand;
+global using Ordering.Application.Orders.Commands.UpdateOrderCommand;
+global using Ordering.Application.Orders.Commands.DeleteOrderCommand;
+global using Ordering.Application.Orders.Queries.GetOrdersByName;
+global using Ordering.Application.Orders.Queries.GetOrdersByCustomer;
+global using BuildingBlocks.Pagination;
+global using Ordering.Application.Orders.Queries.GetOrders;

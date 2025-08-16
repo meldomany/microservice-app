@@ -1,0 +1,49 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\eshop-microservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77052C4D-3C92-49D0-BE68-48117F9A290A}|ApiGateways\\YarpApiGateway\\YarpApiGateway.csproj|d:\\eshop-microservices\\apigateways\\yarpapigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{77052C4D-3C92-49D0-BE68-48117F9A290A}|ApiGateways\\YarpApiGateway\\YarpApiGateway.csproj|solutionrelative:apigateways\\yarpapigateway\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\eshop-microservices\\ApiGateways\\YarpApiGateway\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiGateways\\YarpApiGateway\\appsettings.json",
+              "ToolTip": "D:\\eshop-microservices\\ApiGateways\\YarpApiGateway\\appsettings.json",
+              "RelativeToolTip": "ApiGateways\\YarpApiGateway\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-16T08:15:00.649Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
